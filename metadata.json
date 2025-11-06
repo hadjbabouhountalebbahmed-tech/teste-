@@ -1,0 +1,5 @@
+{
+  "name": "Assistant Infirmier IA",
+  "description": "Une application pour aider le personnel infirmier à générer des notes d'évolution de patients en utilisant l'IA. Elle permet de remplir des formulaires cliniques détaillés, de générer des notes narratives professionnelles, de gérer plusieurs patients et d'exporter les notes au format PDF.",
+  "requestFramePermissions": []
+}
